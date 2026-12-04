@@ -4,226 +4,263 @@
   "tool": "non-slop",
   "entries": [
     {
-      "key": "cream-terracotta@skills/spritecast/scripts/pixeledit.html",
+      "key": "cream-terracotta",
       "rule": "cream-terracotta",
       "file": "skills/spritecast/scripts/pixeledit.html",
-      "severity": "P1"
+      "severity": "P1",
+      "scope": "project"
     },
     {
       "key": "heavy-image@docs/actions-small.gif",
       "rule": "heavy-image",
       "file": "docs/actions-small.gif",
-      "severity": "P2"
+      "severity": "P2",
+      "scope": "file"
     },
     {
       "key": "heavy-image@docs/actions.gif",
       "rule": "heavy-image",
       "file": "docs/actions.gif",
-      "severity": "P2"
+      "severity": "P2",
+      "scope": "file"
     },
     {
       "key": "heavy-image@docs/animal-walk.gif",
       "rule": "heavy-image",
       "file": "docs/animal-walk.gif",
-      "severity": "P2"
+      "severity": "P2",
+      "scope": "file"
     },
     {
       "key": "heavy-image@docs/banner.gif",
       "rule": "heavy-image",
       "file": "docs/banner.gif",
-      "severity": "P2"
+      "severity": "P2",
+      "scope": "file"
     },
     {
       "key": "heavy-image@docs/carry-left-hand.es.gif",
       "rule": "heavy-image",
       "file": "docs/carry-left-hand.es.gif",
-      "severity": "P2"
+      "severity": "P2",
+      "scope": "file"
     },
     {
       "key": "heavy-image@docs/carry-left-hand.gif",
       "rule": "heavy-image",
       "file": "docs/carry-left-hand.gif",
-      "severity": "P2"
+      "severity": "P2",
+      "scope": "file"
     },
     {
       "key": "heavy-image@docs/carry-left-hand.ja.gif",
       "rule": "heavy-image",
       "file": "docs/carry-left-hand.ja.gif",
-      "severity": "P2"
+      "severity": "P2",
+      "scope": "file"
     },
     {
       "key": "heavy-image@docs/carry-left-hand.ko.gif",
       "rule": "heavy-image",
       "file": "docs/carry-left-hand.ko.gif",
-      "severity": "P2"
+      "severity": "P2",
+      "scope": "file"
     },
     {
       "key": "heavy-image@docs/carry-left-hand.pt-BR.gif",
       "rule": "heavy-image",
       "file": "docs/carry-left-hand.pt-BR.gif",
-      "severity": "P2"
+      "severity": "P2",
+      "scope": "file"
     },
     {
       "key": "heavy-image@docs/carry-left-hand.zh-CN.gif",
       "rule": "heavy-image",
       "file": "docs/carry-left-hand.zh-CN.gif",
-      "severity": "P2"
+      "severity": "P2",
+      "scope": "file"
     },
     {
       "key": "heavy-image@docs/character-walk.gif",
       "rule": "heavy-image",
       "file": "docs/character-walk.gif",
-      "severity": "P2"
+      "severity": "P2",
+      "scope": "file"
     },
     {
       "key": "heavy-image@docs/characters.png",
       "rule": "heavy-image",
       "file": "docs/characters.png",
-      "severity": "P2"
+      "severity": "P2",
+      "scope": "file"
     },
     {
       "key": "heavy-image@docs/effects.gif",
       "rule": "heavy-image",
       "file": "docs/effects.gif",
-      "severity": "P2"
+      "severity": "P2",
+      "scope": "file"
     },
     {
       "key": "heavy-image@docs/hero.es.gif",
       "rule": "heavy-image",
       "file": "docs/hero.es.gif",
-      "severity": "P2"
+      "severity": "P2",
+      "scope": "file"
     },
     {
       "key": "heavy-image@docs/hero.gif",
       "rule": "heavy-image",
       "file": "docs/hero.gif",
-      "severity": "P2"
+      "severity": "P2",
+      "scope": "file"
     },
     {
       "key": "heavy-image@docs/hero.ja.gif",
       "rule": "heavy-image",
       "file": "docs/hero.ja.gif",
-      "severity": "P2"
+      "severity": "P2",
+      "scope": "file"
     },
     {
       "key": "heavy-image@docs/hero.ko.gif",
       "rule": "heavy-image",
       "file": "docs/hero.ko.gif",
-      "severity": "P2"
+      "severity": "P2",
+      "scope": "file"
     },
     {
       "key": "heavy-image@docs/hero.pt-BR.gif",
       "rule": "heavy-image",
       "file": "docs/hero.pt-BR.gif",
-      "severity": "P2"
+      "severity": "P2",
+      "scope": "file"
     },
     {
       "key": "heavy-image@docs/hero.zh-CN.gif",
       "rule": "heavy-image",
       "file": "docs/hero.zh-CN.gif",
-      "severity": "P2"
+      "severity": "P2",
+      "scope": "file"
     },
     {
       "key": "heavy-image@docs/loop-2d.gif",
       "rule": "heavy-image",
       "file": "docs/loop-2d.gif",
-      "severity": "P2"
+      "severity": "P2",
+      "scope": "file"
     },
     {
       "key": "heavy-image@docs/render-vs-drawn.es.gif",
       "rule": "heavy-image",
       "file": "docs/render-vs-drawn.es.gif",
-      "severity": "P2"
+      "severity": "P2",
+      "scope": "file"
     },
     {
       "key": "heavy-image@docs/render-vs-drawn.gif",
       "rule": "heavy-image",
       "file": "docs/render-vs-drawn.gif",
-      "severity": "P2"
+      "severity": "P2",
+      "scope": "file"
     },
     {
       "key": "heavy-image@docs/render-vs-drawn.ja.gif",
       "rule": "heavy-image",
       "file": "docs/render-vs-drawn.ja.gif",
-      "severity": "P2"
+      "severity": "P2",
+      "scope": "file"
     },
     {
       "key": "heavy-image@docs/render-vs-drawn.ko.gif",
       "rule": "heavy-image",
       "file": "docs/render-vs-drawn.ko.gif",
-      "severity": "P2"
+      "severity": "P2",
+      "scope": "file"
     },
     {
       "key": "heavy-image@docs/render-vs-drawn.pt-BR.gif",
       "rule": "heavy-image",
       "file": "docs/render-vs-drawn.pt-BR.gif",
-      "severity": "P2"
+      "severity": "P2",
+      "scope": "file"
     },
     {
       "key": "heavy-image@docs/render-vs-drawn.zh-CN.gif",
       "rule": "heavy-image",
       "file": "docs/render-vs-drawn.zh-CN.gif",
-      "severity": "P2"
+      "severity": "P2",
+      "scope": "file"
     },
     {
       "key": "heavy-image@docs/seats.png",
       "rule": "heavy-image",
       "file": "docs/seats.png",
-      "severity": "P2"
+      "severity": "P2",
+      "scope": "file"
     },
     {
       "key": "heavy-image@docs/showcase.png",
       "rule": "heavy-image",
       "file": "docs/showcase.png",
-      "severity": "P2"
+      "severity": "P2",
+      "scope": "file"
     },
     {
       "key": "heavy-image@docs/views.png",
       "rule": "heavy-image",
       "file": "docs/views.png",
-      "severity": "P2"
+      "severity": "P2",
+      "scope": "file"
     },
     {
       "key": "heavy-image@skills/spritecast/styles/cozy.png",
       "rule": "heavy-image",
       "file": "skills/spritecast/styles/cozy.png",
-      "severity": "P2"
+      "severity": "P2",
+      "scope": "file"
     },
     {
       "key": "html-lang@skills/spritecast/scripts/pixeledit.html",
       "rule": "html-lang",
       "file": "skills/spritecast/scripts/pixeledit.html",
-      "severity": "P1"
+      "severity": "P1",
+      "scope": "file"
     },
     {
       "key": "html-lang@skills/spritecast/scripts/render_char.html",
       "rule": "html-lang",
       "file": "skills/spritecast/scripts/render_char.html",
-      "severity": "P1"
+      "severity": "P1",
+      "scope": "file"
     },
     {
       "key": "html-lang@skills/spritecast/scripts/render.html",
       "rule": "html-lang",
       "file": "skills/spritecast/scripts/render.html",
-      "severity": "P1"
+      "severity": "P1",
+      "scope": "file"
     },
     {
       "key": "viewport@skills/spritecast/scripts/pixeledit.html",
       "rule": "viewport",
       "file": "skills/spritecast/scripts/pixeledit.html",
-      "severity": "P1"
+      "severity": "P1",
+      "scope": "file"
     },
     {
       "key": "viewport@skills/spritecast/scripts/render_char.html",
       "rule": "viewport",
       "file": "skills/spritecast/scripts/render_char.html",
-      "severity": "P1"
+      "severity": "P1",
+      "scope": "file"
     },
     {
       "key": "viewport@skills/spritecast/scripts/render.html",
       "rule": "viewport",
       "file": "skills/spritecast/scripts/render.html",
-      "severity": "P1"
+      "severity": "P1",
+      "scope": "file"
     }
   ]
 }
